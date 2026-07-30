@@ -21,7 +21,7 @@ const LoginForm = ({ role, title, subtitle }) => {
         <div className="w-full max-w-md animate-fade-in">
           <Link
             to="/login"
-            className="inline-flex items-center gap-2 text-slate-400 hover:text-slate-700 text-sm mb-10 transition-colors mt-2.5 ml-2.5"
+            className="inline-flex items-center gap-2 text-slate-400 hover:text-slate-700 text-sm mb-10 transition-colors mt-2.5"
           >
             <ArrowLeftIcon size={16} /> Back to portal
           </Link>

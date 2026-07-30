@@ -9,8 +9,8 @@ const LoginLeftSide = () => {
         </h1>
         <p className="text-slate-400 text-lg max-w-md leading-relaxed">
           {" "}
-          Streamline your workforce operations, track attendace, manage payroll,
-          and empower your team securely.
+          Streamline your workforce operations, track attendance, manage
+          payroll, and empower your team securely.
         </p>
       </div>
     </div>
